@@ -1,0 +1,6 @@
+{
+  "name": "İlknur & Barış — Wedding Invitation",
+  "description": "An interactive luxury Islamic wedding invitation with a realistic 3D envelope-opening experience, ceremony details, live countdown, keepsake gallery, and venue directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

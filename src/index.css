@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Royal Burgundy, Oxblood Wine, Champagne Cream & Antique Gold Palette */
+  --color-wine-deep: #24050b;
+  --color-wine: #3b0a14;
+  --color-wine-mid: #53101e;
+  --color-wine-bright: #6f1c2d;
+
+  --color-cream: #f8ebd4;
+  --color-cream-light: #fcf3e3;
+  --color-parchment: #f1e0c4;
+  --color-champagne: #e3c89c;
+
+  --color-gold: #c9a464;
+  --color-gold-light: #ebd3a2;
+  --color-gold-dark: #8c6931;
+
+  --color-ink: #2b0910;
+  --color-ink-muted: #65353d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f8ebd4;
+    color: #2b0910;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #f8ebd4;
+  }
+
+  ::selection {
+    background-color: rgba(201, 164, 100, 0.34);
+    color: #24050b;
+  }
+}
+
+/* Warm champagne-cream parchment paper echoing the inner letter card */
+.paper-cream {
+  background-color: #f8ebd4;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(95, 45, 35, 0.018) 0px,
+      rgba(95, 45, 35, 0.018) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(95, 45, 35, 0.014) 0px,
+      rgba(95, 45, 35, 0.014) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(ellipse at 50% 0%, rgba(255, 249, 236, 0.85), rgba(235, 212, 178, 0.42));
+}
+
+.paper-card-cream {
+  background-color: #fcf3e3;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(102, 52, 38, 0.02) 0px,
+      rgba(102, 52, 38, 0.02) 1px,
+      transparent 1px,
+      transparent 2.5px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(102, 52, 38, 0.015) 0px,
+      rgba(102, 52, 38, 0.015) 1px,
+      transparent 1px,
+      transparent 2.5px
+    ),
+    linear-gradient(155deg, #fff8eb 0%, #f8ebd3 55%, #f0dcc0 100%);
+}
+
+/* Matte imperial oxblood/burgundy cotton stock for the luxury envelope */
+.paper-burgundy {
+  background-color: #3d0a14;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 230, 200, 0.02) 0px,
+      rgba(255, 230, 200, 0.02) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(20, 2, 6, 0.04) 0px,
+      rgba(20, 2, 6, 0.04) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    linear-gradient(155deg, #561120 0%, #3d0a14 52%, #29050c 100%);
+}
+
+/* Luminous flowing wine-red satin silk backdrop matching reference photo */
+.silk-backdrop {
+  background-color: #460b17;
+  background-image:
+    radial-gradient(ellipse 85% 60% at 16% 18%, rgba(162, 68, 86, 0.58) 0%, transparent 56%),
+    radial-gradient(ellipse 68% 58% at 80% 82%, rgba(28, 3, 9, 0.78) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 42% at 62% 24%, rgba(145, 52, 70, 0.42) 0%, transparent 58%),
+    linear-gradient(
+      132deg,
+      rgba(128, 42, 58, 0.62) 0%,
+      rgba(66, 12, 23, 0.72) 26%,
+      rgba(138, 48, 66, 0.42) 48%,
+      rgba(44, 7, 15, 0.85) 72%,
+      rgba(98, 26, 40, 0.56) 100%
+    );
+}
+
+/* Regal wine-silk section backdrop for hero and story bands */
+.wine-sanctuary {
+  background-color: #2f0710;
+  background-image:
+    radial-gradient(ellipse 75% 58% at 24% 12%, rgba(132, 42, 58, 0.42) 0%, transparent 60%),
+    radial-gradient(ellipse 65% 55% at 85% 88%, rgba(18, 2, 6, 0.72) 0%, transparent 65%),
+    linear-gradient(148deg, #4b0d1a 0%, #340811 48%, #22040a 100%);
+}
+
+/* Champagne-gold foil wax seal matching the luxury burgundy palette */
+.wax-seal-surface {
+  background:
+    radial-gradient(circle at 30% 26%, #f3dfad 0%, #c8a15c 38%, #8f6b2e 76%, #614518 100%);
+  box-shadow:
+    0 12px 26px -6px rgba(14, 2, 5, 0.68),
+    0 4px 10px rgba(14, 2, 5, 0.42),
+    inset 0 2px 5px rgba(255, 245, 214, 0.62),
+    inset 0 -3px 7px rgba(56, 36, 9, 0.6);
+}
+
+/* Burgundy & champagne-gold foil Islamic geometric envelope liner */
+.envelope-liner {
+  background-color: #24050b;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ebd3a2' stroke-width='0.9' stroke-opacity='0.34' stroke-linejoin='round'%3E%3Cpath d='M50 18L58 32L73 27L68 42L82 50L68 58L73 73L58 68L50 82L42 68L27 73L32 58L18 50L32 42L27 27L42 32Z'/%3E%3Cpath d='M22 0L12 12L0 22M78 0L88 12L100 22M78 100L88 88L100 78M22 100L12 88L0 78'/%3E%3Cpath d='M22 0L27 27M78 0L73 27M50 18L36 0M50 18L64 0M22 100L27 73M78 100L73 73M50 82L36 100M50 82L64 100M0 22L27 27M0 78L27 73M18 50L0 36M18 50L0 64M100 22L73 27M100 78L73 73M82 50L100 36M82 50L100 64'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+/* Subtle seamless Islamic geometric star-and-cross lattice for wine-silk sections */
+.islamic-pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ebd3a2' stroke-width='0.85' stroke-opacity='0.11' stroke-linejoin='round'%3E%3Cpath d='M50 18L58 32L73 27L68 42L82 50L68 58L73 73L58 68L50 82L42 68L27 73L32 58L18 50L32 42L27 27L42 32Z'/%3E%3Cpath d='M22 0L12 12L0 22M78 0L88 12L100 22M78 100L88 88L100 78M22 100L12 88L0 78'/%3E%3Cpath d='M22 0L27 27M78 0L73 27M50 18L36 0M50 18L64 0M22 100L27 73M78 100L73 73M50 82L36 100M50 82L64 100M0 22L27 27M0 78L27 73M18 50L0 36M18 50L0 64M100 22L73 27M100 78L73 73M82 50L100 36M82 50L100 64'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 92px 92px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 5.5s ease-in-out infinite;
+}
+
+@keyframes mote-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.62;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(18px, -70px, 0);
+    opacity: 0;
+  }
+}
+
+.animate-mote {
+  animation: mote-drift var(--mote-dur, 11s) ease-in-out var(--mote-delay, 0s) infinite;
+}
+
+@keyframes shimmer-breath {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-shimmer-breath {
+  animation: shimmer-breath 3.4s ease-in-out infinite;
+}
+
+@keyframes star-twinkle {
+  0%, 100% {
+    opacity: var(--star-min, 0.22);
+    transform: scale(0.82);
+  }
+  50% {
+    opacity: var(--star-max, 0.95);
+    transform: scale(1.18);
+  }
+}
+
+.animate-star-twinkle {
+  animation: star-twinkle var(--star-dur, 4.4s) ease-in-out var(--star-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-mote,
+  .animate-shimmer-breath,
+  .animate-star-twinkle {
+    animation: none !important;
+  }
+}
